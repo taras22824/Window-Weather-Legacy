@@ -18,3 +18,5 @@ This client-side atmospheric mod makes your windows react to the weather outside
 
 ### 🙏 Credits:
 * Based on the original **Weather Glass** mod by *duffopuffo* for modern Minecraft versions.
+
+Co-authored-by: Claude <noreply@anthropic.com>
